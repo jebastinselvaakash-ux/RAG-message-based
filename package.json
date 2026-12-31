@@ -1,0 +1,13 @@
+{
+  "name": "ackerman-ai-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ackerman AI — a source-aware AI chat workspace with pictures for searches, image generation, and GitHub repository inspection.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
